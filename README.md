@@ -129,8 +129,8 @@ Make sure Ollama is running locally.
 Clone the repository:
 
 ```bash
-git clone <your-repository-url>
-cd AiSupportSolution
+git clone https://github.com/FatimaDavoudi/dotnet-ai-support-agent.git
+cd dotnet-ai-support-agent
 ```
 
 Restore dependencies:
