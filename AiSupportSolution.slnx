@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AiSupportAgent.Tests/AiSupportAgent.Tests.csproj" />
+  <Project Path="AiSupportAgent/AiSupportAgent.csproj" />
+  <Project Path="RagCore/RagCore.csproj" />
+  <Project Path="RagDemo/RagDemo.csproj" />
+</Solution>
